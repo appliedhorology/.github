@@ -1,6 +1,6 @@
 # Applied Horology
 
-Watches and software for independent watchmakers and microbrands.
+We make watches, and precise tools for the people who make them.
 
 ## Workbench
 
