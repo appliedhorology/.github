@@ -1,6 +1,6 @@
 # Applied Horology
 
-We make watches, and precise tools for the people who make them.
+Free tools for independent watchmakers and microbrands.
 
 ## Workbench
 
